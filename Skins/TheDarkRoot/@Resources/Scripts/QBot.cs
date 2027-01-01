@@ -59,7 +59,7 @@ namespace TDR
     {
         const double DIZI_SN = 1800, DURUM_SN = 3, SISTEM_SN = 6, SINIR_SN = 20, OZET_SN = 60, GECMIS_SN = 300;
         static readonly CultureInfo I = CultureInfo.InvariantCulture; static readonly Encoding U8 = new UTF8Encoding(false);
-        static string klasor = "", tdr = "", ayarYolu = "", oturumYolu = "", veriYolu = "", behavior = "";
+        static string klasor = "", tdr = "", ayarYolu = "", oturumYolu = "", veriYolu = "", behavior = "", ayarKlasoru = "";
         static string adres = "", ad = "", parola = ""; static DateTime ayarZamani; static QBaglanti bag;
 
         sealed class Soz : Exception { public Soz(string s) : base(s) { } }   // panelde olduğu gibi gösterilecek neden
@@ -68,7 +68,7 @@ namespace TDR
         public static void Hazirla(string ayarlar)
         {
             string l = Environment.GetEnvironmentVariable("LOCALAPPDATA") ?? ""; klasor = Path.Combine(l, "TDqBot"); tdr = Path.Combine(l, "TDRainmeter");
-            ayarYolu = Path.Combine(klasor, "ayar.json"); oturumYolu = Path.Combine(klasor, "oturum.dat"); veriYolu = Path.Combine(klasor, "veri.txt"); behavior = Path.Combine(ayarlar, "Behavior.inc"); D.Oku(ayarlar);
+            ayarYolu = Path.Combine(klasor, "ayar.json"); oturumYolu = Path.Combine(klasor, "oturum.dat"); veriYolu = Path.Combine(klasor, "veri.txt"); behavior = Path.Combine(ayarlar, "Behavior.inc"); ayarKlasoru = ayarlar; D.Oku(ayarlar);
         }
 
         // ---- küçük işler
@@ -392,6 +392,32 @@ namespace TDR
             }
             hataSay = 0; Yayinla(); return testVar || araNo != "" ? 1 : DURUM_SN;
         }
+        // ---- masaüstü rengi: qBot'ta "TDRainmeter'ı izle" açıksa Divoom ekranları panellerle aynı renge geçer
+        static string renkDamga = "", renk = "", renkGiden = ""; static DateTime renkBak, renkSon;
+        static string TemaDosyasi() { string r; return Inc.Oku(Path.Combine(ayarKlasoru, "Theme.inc")).TryGetValue("Renk", out r) && Regex.IsMatch(r, "^[A-Za-z]+$") ? Path.Combine(ayarKlasoru, "..", "Themes", r + ".inc") : ""; }
+        static string TemaRengi(string yol)   // vurgu, çizgi, parlak, ikinci: #1b80cb,#7dc8ff,#b9ffff,#ffbe5a ; okunamazsa boş
+        {
+            var t = Inc.Oku(yol); var l = new List<string>();
+            foreach (var k in new[] { "Vurgu", "Cizgi", "Parlak", "Ikinci" })
+            {
+                string v; if (!t.TryGetValue(k, out v)) return ""; var p = v.Split(','); byte a, b, c; if (p.Length < 3 || !byte.TryParse(p[0].Trim(), out a) || !byte.TryParse(p[1].Trim(), out b) || !byte.TryParse(p[2].Trim(), out c)) return "";
+                l.Add("#" + a.ToString("x2") + b.ToString("x2") + c.ToString("x2"));
+            }
+            return string.Join(",", l);
+        }
+        static void RenkBildir()   // değişince hemen, ayrıca dakikada bir; hatası panelleri etkilemez
+        {
+            var simdi = DateTime.UtcNow; if (simdi < renkBak) return; renkBak = simdi.AddSeconds(1);
+            try
+            {
+                string yol = TemaDosyasi(); if (yol == "") return; string d = yol + File.GetLastWriteTimeUtc(yol).Ticks;   // özel renkte ad aynı kalır, dosyanın içi değişir
+                if (d != renkDamga) { string y = TemaRengi(yol); if (y == "") return; renk = y; renkDamga = d; }   // yarım yazılmış dosya bir sonraki turda yeniden okunur
+                if (renk == renkGiden && simdi < renkSon) return;
+                renkGiden = renk; renkSon = simdi.AddSeconds(15); int kod = Istek("POST", "gatecolor", G("color", renk), 5).Kod;
+                renkSon = DateTime.UtcNow.AddSeconds(kod == 200 ? 60 : kod == 403 || kod == 404 ? 300 : 5);   // 403: hesap Sistem bölümünü göremiyor, 404: qBot sürümü bunu bilmiyor
+            }
+            catch { }
+        }
         static bool RainmeterVar() { var l = Process.GetProcessesByName("Rainmeter"); foreach (var p in l) p.Dispose(); return l.Length > 0; }
 
         public static void Calis()   // Rainmeter açık kaldıkça çalışır
@@ -399,7 +425,9 @@ namespace TDR
             if (!File.Exists(ayarYolu)) return;
             using (var kilit = new Mutex(false, @"Local\TDqBotKopru"))
             {
-                bool benim; try { benim = kilit.WaitOne(0); } catch (AbandonedMutexException) { benim = true; } if (!benim) return;   // öteki panelin köprüsü zaten çalışıyor
+                // Tema değişince paneller yenilenir: eski köprü kapanırken başlayan yenisi kilidi kısa bir süre bekler, yoksa ortada köprü kalmazdı
+                bool rm = RainmeterVar(), benim; try { benim = kilit.WaitOne(5000); } catch (AbandonedMutexException) { benim = true; } if (!benim) return;   // öteki panelin köprüsü zaten çalışıyor
+                if (rm && !RainmeterVar()) { kilit.ReleaseMutex(); return; }   // beklerken Rainmeter kapandıysa arkada köprü bırakılmaz
                 try { Dongu(); } finally { kilit.ReleaseMutex(); }
             }
         }
@@ -417,10 +445,11 @@ namespace TDR
                 }
                 if (simdi >= sonraki)
                 {
-                    if (!File.Exists(ayarYolu)) return; if (File.GetLastWriteTimeUtc(ayarYolu) != ayarZamani) { AyarOku(); Bastan(); engel = ""; }
+                    if (!File.Exists(ayarYolu)) return; if (File.GetLastWriteTimeUtc(ayarYolu) != ayarZamani) { AyarOku(); Bastan(); engel = renkGiden = ""; }
                     if (engel != "") { if (simdi >= engelSon) engel = ""; else { DurumYaz(engel, new string[0], engelEk); sonraki = simdi.AddSeconds(5); } }
                     if (engel == "") { double bekle; try { bekle = Tur(); } catch { hataSay++; bagli = false; DurumYaz("kopuk", new string[0], ""); bekle = Math.Min(30, 5 * hataSay); } sonraki = DateTime.UtcNow.AddSeconds(bekle); }
                 }
+                if (bagli && engel == "") RenkBildir();
                 for (int i = 0; i < 8 && Directory.GetFiles(klasor, "komut_*.txt").Length == 0; i++) Thread.Sleep(25);
             }
         }

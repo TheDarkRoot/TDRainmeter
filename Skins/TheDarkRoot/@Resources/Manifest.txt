@@ -6498,7 +6498,7 @@
 55474|d340acfaa9564116|@Resources/Scripts/Music Bar.lua
 46156|d45f87c9ef976415|@Resources/Scripts/Notes.lua
 42522|a12c22c8f14601f3|@Resources/Scripts/Power.lua
-43664|039065b26f880ccf|@Resources/Scripts/QBot.cs
+46302|b34a7b256c4da27d|@Resources/Scripts/QBot.cs
 39918|b1f50da77e97e66f|@Resources/Scripts/Recycle Bin.lua
 60320|44785fa047cb54be|@Resources/Scripts/Settings.lua
 3342|457d7dc370c98729|@Resources/Scripts/SystemBridge.ps1
@@ -6507,7 +6507,7 @@
 44703|bfb7051e0173d553|@Resources/Scripts/SystemQuick.cs
 59682|71f6a743b58db8ae|@Resources/Scripts/SystemTools.cs
 15742|3208499a64ebf8b5|@Resources/Scripts/SystemVisual.cs
-373760|8f42bae9b8ff6d94|@Resources/Scripts/TDRHost.dll
+374784|7b034dc8f01ad0ca|@Resources/Scripts/TDRHost.dll
 45842|3e6b7da51f784221|@Resources/Scripts/TDRainmeter Kurulum.lua
 44112|146f71603543b0d2|@Resources/Scripts/Volume.lua
 81006|f89e069ff4bba472|@Resources/Scripts/YouTube Player.lua
@@ -6559,4 +6559,4 @@
 4690|29a9156774420c28|qBot/Server/Server.ini
 4764|3ec6bf89c50b9881|qBot/Speed/Speed.ini
 5192|c28184e0a8a5b424|qBot/Torrents/Torrents.ini
-821873|bfedc513ae51a982|@Resources/Repair.zip
+823144|095ff59a3e06ec32|@Resources/Repair.zip
