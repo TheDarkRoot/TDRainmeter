@@ -1,0 +1,4 @@
+﻿Write your code here.
+
+Click the panel to open this file in Notepad.
+When you save it, the panel refreshes within a few seconds.

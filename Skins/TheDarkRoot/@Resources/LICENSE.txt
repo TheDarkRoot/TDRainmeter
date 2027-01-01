@@ -1,0 +1,10 @@
+﻿TDRainmeter
+Copyright (c) 2026 TheDarkRoot
+
+This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+You may share and adapt it for non-commercial purposes, provided that you credit TheDarkRoot and distribute your
+contributions under the same license. It is provided "as is", without warranty of any kind.
+
+Third-party components, fonts and services keep their own terms: see THIRD PARTY NOTICES.txt.

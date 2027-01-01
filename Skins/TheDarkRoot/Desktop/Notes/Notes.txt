@@ -1,0 +1,4 @@
+﻿Kodlarınızı buraya yazın.
+
+Panele tıklayınca bu dosya Not Defteri'nde açılır.
+Kaydettiğinizde panel birkaç saniye içinde yenilenir.

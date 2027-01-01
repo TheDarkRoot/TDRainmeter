@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<!-- YouTube ekranı: tarayıcıda çalan videoyu sessiz ve eş zamanlı oynatır. Hangi video, kaçıncı saniye ve durumu Ekran.lua bildirir. -->
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:transparent}
+#kap{position:absolute;inset:0;opacity:0;transition:opacity .4s}
+#kap.acik{opacity:1}
+#kap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+</head>
+<body>
+<div id="kap"><div id="oynatici"></div></div>
+<script>
+let oynatici = null, hazir = false, istenen = '', yuklu = '', oynuyor = false, sn = 0, geldi = 0;
+const kap = document.getElementById('kap');
+const bildir = (is, id, kod) => { try { RainmeterAPI.Bang('[!CommandMeasure Betik "' + is + "('" + id + "','" + (kod || '') + "')\"]"); } catch (e) {} };
+
+function yukle() {
+  if (!hazir || !istenen || istenen === yuklu) return;
+  yuklu = istenen;
+  kap.classList.remove('acik');
+  oynatici.mute();
+  oynatici.loadVideoById({ videoId: yuklu, startSeconds: Math.max(0, sn) });
+}
+function esle() {
+  if (!hazir || !yuklu) return;
+  const d = oynatici.getPlayerState();
+  const hedef = sn + (oynuyor ? (performance.now() - geldi) / 1000 : 0);
+  if (d === 1 || d === 2) {
+    if (Math.abs(oynatici.getCurrentTime() - hedef) > 2.5) oynatici.seekTo(hedef, true);
+    if (oynuyor && d === 2) oynatici.playVideo();
+    if (!oynuyor && d === 1) oynatici.pauseVideo();
+  } else if (oynuyor && d === 5) oynatici.playVideo();
+}
+// Ekran.lua saniyede bir çağırır
+window.tdr = (id, saniye, calisiyor) => {
+  if (!/^[\w-]{11}$/.test(id)) { istenen = ''; if (hazir && yuklu) oynatici.stopVideo(); yuklu = ''; kap.classList.remove('acik'); return; }
+  istenen = id; sn = saniye; oynuyor = !!calisiyor; geldi = performance.now();
+  yukle(); esle();
+};
+window.onYouTubeIframeAPIReady = () => {
+  oynatici = new YT.Player('oynatici', {
+    width: '100%', height: '100%',
+    playerVars: { autoplay: 1, mute: 1, controls: 0, disablekb: 1, fs: 0, rel: 0, playsinline: 1, iv_load_policy: 3, origin: location.origin },
+    events: {
+      onReady: () => { hazir = true; oynatici.mute(); yukle(); },
+      onStateChange: e => { if (e.data === 1) { kap.classList.add('acik'); bildir('Oldu', yuklu); esle(); } },
+      onError: e => { kap.classList.remove('acik'); bildir('Olmaz', yuklu, e.data); }   // gömülü oynatma kapalıysa kapak kalır
+    }
+  });
+};
+const s = document.createElement('script');
+s.src = 'https://www.youtube.com/iframe_api';
+s.onerror = () => bildir('Olmaz', istenen, 'API');
+document.head.appendChild(s);
+</script>
+</body>
+</html>
