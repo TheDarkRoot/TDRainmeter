@@ -15,7 +15,7 @@ SETTINGS
 PANELS (under Skins\TheDarkRoot)
 
   AI\AI Core\AI Core.ini
-      The AI core in the exact center of the screen. It has ten views: Rings, Lines, Rhythm, Particles, Clock, Globe, Radar, Wolf, Cover, Matrix. On Auto it changes by itself with the tempo of the music. It reacts to music, its color shifts toward a warning when the PC gets hot, and it speeds up while the AI window is answering. Clicks pass through it and it has no right-click menu.
+      The AI core in the exact center of the screen. Its ring (Rings, Lines, Rhythm, Particles) and its center (Cloud, Clock, Globe, Radar, Wolf, Cover, Matrix) are chosen separately; a part set to Auto changes by itself with the tempo of the music. It reacts to music, its color shifts toward a warning when the PC gets hot, and it speeds up while the AI window is answering. Clicks pass through it and it has no right-click menu.
 
   Audio\Music Bar\Music Bar.ini
       Music bar above the taskbar. Its height follows the level of the app that is playing. It has six styles: Blocks, Bars, Mirror, Wave, Dots, Line. Its color comes from the theme or from the cover of the playing track. The choices are in the Settings panel. Clicks pass through it.
@@ -74,7 +74,7 @@ SHARED FILES (under Skins\TheDarkRoot\@Resources)
   Settings\Language.inc           The language (Turkish or English).
   Languages\*.inc                Panel texts in both languages.
   Settings\Shortcuts.inc          Drives, folders, 18 program and 18 website shortcuts.
-  Settings\AI Core.inc            The center view (1 Rings, 2 Lines, 3 Rhythm, 4 Particles, 5 Clock, 6 Globe, 7 Radar, 8 Wolf, 9 Cover, 10 Matrix; Oto=1 follows the tempo).
+  Settings\AI Core.inc            The ring around the center (Cevre: 1 Rings, 2 Lines, 3 Rhythm, 4 Particles) and the center itself (Varyant: 0 Cloud, 5 Clock, 6 Globe, 7 Radar, 8 Wolf, 9 Cover, 10 Matrix); CevreOto=1 and Oto=1 follow the tempo.
   Settings\Behavior.inc           Profile, game mode, night theme, city, temperature warning, update repository, qBot share path.
   Settings\Hotkeys.inc            Keyboard shortcuts.
   Settings\Sizes.inc              Size of each panel: XS, S, M, L, XL.
@@ -83,7 +83,7 @@ SHARED FILES (under Skins\TheDarkRoot\@Resources)
   Settings\qBot Menu - *.inc      Buttons on the actions page of the four qBot panels.
   Scales\*.inc                   Scale and image set for each screen and size.
   Themes\Blue, Green, Orange, Red.inc   Colors of the four themes that ship with the package. Purple, cyan, gold and white are generated on your PC during setup, a custom color when you choose it.
-  AI Core\1-10.inc                 Line widths of the center views.
+  AI Core\0-10.inc                 Line widths of the center views.
   qBot\Speed, Network, Torrents, Server.inc   Layout of the four qBot panels.
   Scripts\*.lua                   The script of each panel, with the same name. The English versions are in Scripts\English.
   Scripts\qBotBridge.ps1          Starts the qBot bridge; the actual code is in TDRHost.dll (QBot.cs).

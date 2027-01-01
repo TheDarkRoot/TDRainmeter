@@ -15,7 +15,7 @@ AYARLAR
 PANELLER (Skins\TheDarkRoot altında)
 
   AI\AI Core\AI Core.ini
-      Ekranın tam ortasındaki yapay zekâ merkezi. On görünümü vardır: Halkalar, Çizgiler, Ritim, Parçacık, Saat, Dünya, Radar, Kurt, Kapak, Matrix. Otomatik seçilirse müziğin temposuna göre kendisi değişir. Müziğe tepki verir, bilgisayar ısınınca rengi uyarıya kayar, yapay zekâ penceresinde soru yanıtlanırken hızlanır. Tıklamalar arkasına geçer, sağ tık menüsü açılmaz.
+      Ekranın tam ortasındaki yapay zekâ merkezi. Çevresi (Halkalar, Çizgiler, Ritim, Parçacık) ve ortası (Bulut, Saat, Dünya, Radar, Kurt, Kapak, Matrix) ayrı ayrı seçilir; Otomatik seçilen parça müziğin temposuna göre kendisi değişir. Müziğe tepki verir, bilgisayar ısınınca rengi uyarıya kayar, yapay zekâ penceresinde soru yanıtlanırken hızlanır. Tıklamalar arkasına geçer, sağ tık menüsü açılmaz.
 
   Audio\Music Bar\Music Bar.ini
       Görev çubuğunun üstündeki müzik çubuğu. Yüksekliği çalan uygulamanın ses düzeyini izler. Altı biçimi vardır: Kutular, Çubuk, Ayna, Dalga, Nokta, Çizgi. Rengi temadan ya da çalan parçanın kapağından gelir. Seçimler Ayarlar panelindedir. Tıklamalar arkasına geçer.
@@ -74,7 +74,7 @@ ORTAK DOSYALAR (Skins\TheDarkRoot\@Resources altında)
   Settings\Language.inc           Dil seçimi (Turkish ya da English).
   Languages\*.inc                Panel yazılarının iki dildeki karşılığı.
   Settings\Shortcuts.inc          Diskler, klasörler, 18 program ve 18 site kısayolu.
-  Settings\AI Core.inc            Merkezdeki görünüm (1 Halkalar, 2 Çizgiler, 3 Ritim, 4 Parçacık, 5 Saat, 6 Dünya, 7 Radar, 8 Kurt, 9 Kapak, 10 Matrix; Oto=1 tempoya göre).
+  Settings\AI Core.inc            Merkezin çevresi (Cevre: 1 Halkalar, 2 Çizgiler, 3 Ritim, 4 Parçacık) ve ortası (Varyant: 0 Bulut, 5 Saat, 6 Dünya, 7 Radar, 8 Kurt, 9 Kapak, 10 Matrix); CevreOto=1 ve Oto=1 tempoya göre.
   Settings\Behavior.inc           Profil, oyun modu, gece teması, şehir, sıcaklık uyarısı, güncelleme deposu, qBot paylaşım yolu.
   Settings\Hotkeys.inc            Klavye kısayolları.
   Settings\Sizes.inc              Her panelin boyu: XS, S, M, L, XL.
@@ -83,7 +83,7 @@ ORTAK DOSYALAR (Skins\TheDarkRoot\@Resources altında)
   Settings\qBot Menu - *.inc      Dört qBot panelinin işlemler sayfasındaki düğmeler.
   Scales\*.inc                   Her ekran ve boy için ölçek ve görsel seti.
   Themes\Blue, Green, Orange, Red.inc   Hazır gelen dört temanın renkleri. Mor, camgöbeği, altın ve beyaz kurulumda, özel renk seçilince bilgisayarda üretilir.
-  AI Core\1-10.inc                 Merkezdeki görünümlerin çizgi kalınlıkları.
+  AI Core\0-10.inc                 Merkezdeki görünümlerin çizgi kalınlıkları.
   qBot\Speed, Network, Torrents, Server.inc   Dört qBot panelinin yerleşimi.
   Scripts\*.lua                   Her panelin aynı adlı betiği.
   Scripts\qBotBridge.ps1          qBot köprüsünü başlatır; asıl kod TDRHost.dll içindedir (QBot.cs).

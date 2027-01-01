@@ -489,7 +489,12 @@ namespace TDR
         static string Notlar { get { return Path.Combine(Skinler, "TheDarkRoot", "Desktop", "Notes"); } }
         static DateTime kisayolAn = DateTime.MinValue;
         static void AyarKoru() { try { int n = Koruma.Bak(Path.Combine(Kaynak, "Settings"), Notlar, Path.Combine(Klasor, "ayar-kopyasi")); if (n > 0) { Yeniden(); Bang(Yenile); Bildir(D.T("Ayarlar onarıldı"), D.F("{0} bozuk dosya son sağlam kopyadan geri yüklendi.", n)); } } catch (Exception x) { Not(D.T("ayar koruma"), x); } }
-        static void MerkezSira() { string y = Ayar("AI Core.inc"), v; int i; Inc.Oku(y).TryGetValue("Varyant", out v); int.TryParse(v, out i); Inc.YazCok(y, new[] { new KeyValuePair<string, string>("Varyant", (i % 10 + 1).ToString()), new KeyValuePair<string, string>("Oto", "0") }); Bang("!Refresh \"TheDarkRoot\\AI\\AI Core\""); }
+        static void MerkezSira()   // yalnız orta değişir, çevredeki çizim seçildiği gibi kalır
+        {
+            string y = Ayar("AI Core.inc"), v; int i; Inc.Oku(y).TryGetValue("Varyant", out v); int.TryParse(v, out i); var l = new List<KeyValuePair<string, string>>();
+            if (i >= 1 && i <= 4) { l.Add(new KeyValuePair<string, string>("Cevre", i.ToString())); i = 0; }   // tek seçimli eski ayar
+            l.Add(new KeyValuePair<string, string>("Varyant", (i < 5 ? 5 : i > 9 ? 0 : i + 1).ToString())); l.Add(new KeyValuePair<string, string>("Oto", "0")); Inc.YazCok(y, l); Bang("!Refresh \"TheDarkRoot\\AI\\AI Core\"");
+        }
         static void KisayolBak() { string y = Ayar("Hotkeys.inc"); if (!File.Exists(y)) return; var an = File.GetLastWriteTimeUtc(y); if (kisayolAn != DateTime.MinValue && an != kisayolAn) arac.BeginInvoke((Action)(() => ((Kisayol)arac).Kur())); kisayolAn = an; }   // dosya elle değiştirilince
         // hazır gelen kısayolların adları; elle yazılmış adlara dokunulmaz
         static readonly string[] Adlar = { /*k*/"BOŞ", /*k*/"MASAÜSTÜ", /*k*/"BELGELER", /*k*/"İNDİRİLENLER", /*k*/"RESİMLER", /*k*/"MÜZİKLER", /*k*/"VİDEOLAR", /*k*/"NOT DEFTERİ", /*k*/"HESAP MAK.", /*k*/"GÖREV YÖN.", /*k*/"DOSYA GEZG.", /*k*/"KOMUT İST.", /*k*/"DENETİM MAS.", /*k*/"AYGIT YÖN.", /*k*/"DİSK YÖN.", /*k*/"HİZMETLER", /*k*/"KAYIT DÜZ.", /*k*/"KAYNAK İZL.", /*k*/"EKRAN ALINTISI", /*k*/"AYARLAR", /*k*/"GÜNCELLEME", /*k*/"SES AYARI", /*k*/"MAĞAZA", /*k*/"TAKVİM", /*k*/"HARİTALAR", /*k*/"ÇEVİRİ", /*k*/"VİKİPEDİ" };

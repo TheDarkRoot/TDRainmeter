@@ -66,7 +66,7 @@
 
 ### 🌐 Merkez
 
-Ekranın tam ortasındaki yapay zekâ çekirdeği müziğe tepki verir, bilgisayar ısınınca rengi uyarıya döner. **On görünümü** vardır: Halkalar, Çizgiler, Ritim, Parçacık, Saat, Dünya, Radar, Kurt, Kapak, Matrix. **Otomatik** seçilirse müziğin temposuna göre kendisi değişir. Tıklamalar arkasına geçer, masaüstü simgelerinizi engellemez.
+Ekranın tam ortasındaki yapay zekâ çekirdeği müziğe tepki verir, bilgisayar ısınınca rengi uyarıya döner. **Çevresi** (Halkalar, Çizgiler, Ritim, Parçacık) ve **ortası** (Bulut, Saat, Dünya, Radar, Kurt, Kapak, Matrix) ayrı ayrı seçilir; örneğin Çizgiler ile Kurt birlikte olabilir. **28 birleşim** vardır. **Otomatik** seçilen parça müziğin temposuna göre kendisi değişir. Tıklamalar arkasına geçer, masaüstü simgelerinizi engellemez.
 
 ### 🗂️ Kısayollar ve notlar
 

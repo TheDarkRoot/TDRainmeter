@@ -1,3 +1,4 @@
+160|0ff0c62997c125d7|@Resources/AI Core/0.inc
 150|338d33f33a2cd6e8|@Resources/AI Core/1.inc
 160|0ff0c62997c125d7|@Resources/AI Core/10.inc
 160|0ff0c62997c125d7|@Resources/AI Core/2.inc
@@ -950,6 +951,10 @@
 1038|94b6c54587661ff7|@Resources/Images/Buttons/0.56/Music Bar Column Red.png
 481|c01c6366fed2058f|@Resources/Images/Buttons/0.56/Option Blue.png
 464|e99ccbd025a69c75|@Resources/Images/Buttons/0.56/Option Green.png
+495|b9bdcc2120c6a879|@Resources/Images/Buttons/0.56/Option Narrow Blue.png
+484|9e3ff0272f12e5cb|@Resources/Images/Buttons/0.56/Option Narrow Green.png
+494|ee8d4fe687e07220|@Resources/Images/Buttons/0.56/Option Narrow Orange.png
+484|ba7f89d274bad877|@Resources/Images/Buttons/0.56/Option Narrow Red.png
 480|16f5796784a640f3|@Resources/Images/Buttons/0.56/Option Orange.png
 462|1728787fae2b8a98|@Resources/Images/Buttons/0.56/Option Red.png
 876|f5ea41b96351ccf8|@Resources/Images/Buttons/0.56/Player Counter Blue.png
@@ -1326,6 +1331,10 @@
 1157|598368e6faaca73c|@Resources/Images/Buttons/0.65/Music Bar Column Red.png
 614|0d98e1cfe2e3302a|@Resources/Images/Buttons/0.65/Option Blue.png
 608|2858adc2bb852430|@Resources/Images/Buttons/0.65/Option Green.png
+617|334c4b999eca57e3|@Resources/Images/Buttons/0.65/Option Narrow Blue.png
+597|1bc721c4d9631587|@Resources/Images/Buttons/0.65/Option Narrow Green.png
+595|7d0b5512ff07bf83|@Resources/Images/Buttons/0.65/Option Narrow Orange.png
+591|aae6b6bb6e33bb0d|@Resources/Images/Buttons/0.65/Option Narrow Red.png
 602|446a5dc19bbe1bc6|@Resources/Images/Buttons/0.65/Option Orange.png
 599|d78b189eca02c1d8|@Resources/Images/Buttons/0.65/Option Red.png
 1034|42c6c7ef1b4dd276|@Resources/Images/Buttons/0.65/Player Counter Blue.png
@@ -1702,6 +1711,10 @@
 1156|5a23144501a922cc|@Resources/Images/Buttons/0.75/Music Bar Column Red.png
 658|0a585d440424419e|@Resources/Images/Buttons/0.75/Option Blue.png
 662|149184134502d834|@Resources/Images/Buttons/0.75/Option Green.png
+661|ac44acd118b758c8|@Resources/Images/Buttons/0.75/Option Narrow Blue.png
+660|95d831503e4365a8|@Resources/Images/Buttons/0.75/Option Narrow Green.png
+655|1810dc69e13c1b3a|@Resources/Images/Buttons/0.75/Option Narrow Orange.png
+643|0cd5e73c950609c2|@Resources/Images/Buttons/0.75/Option Narrow Red.png
 657|85d4fc8de301925c|@Resources/Images/Buttons/0.75/Option Orange.png
 643|8080a1de7020fb81|@Resources/Images/Buttons/0.75/Option Red.png
 1198|91befcd1f194894f|@Resources/Images/Buttons/0.75/Player Counter Blue.png
@@ -2078,6 +2091,10 @@
 1267|db855d60c33cd1ad|@Resources/Images/Buttons/0.87/Music Bar Column Red.png
 720|8d93373dc0ad333a|@Resources/Images/Buttons/0.87/Option Blue.png
 712|d9c5dd6ceb8fccd9|@Resources/Images/Buttons/0.87/Option Green.png
+717|e8528df5e1a3bc45|@Resources/Images/Buttons/0.87/Option Narrow Blue.png
+716|17d62fcd32448858|@Resources/Images/Buttons/0.87/Option Narrow Green.png
+709|b589eba46f3b91ca|@Resources/Images/Buttons/0.87/Option Narrow Orange.png
+707|b6178380b745c72e|@Resources/Images/Buttons/0.87/Option Narrow Red.png
 711|caecf2f06097ad21|@Resources/Images/Buttons/0.87/Option Orange.png
 713|39869cfbcc453824|@Resources/Images/Buttons/0.87/Option Red.png
 1606|f6553cb030acc4e1|@Resources/Images/Buttons/0.87/Player Counter Blue.png
@@ -2454,6 +2471,10 @@
 1424|4e9da6782dc77b16|@Resources/Images/Buttons/1.16/Music Bar Column Red.png
 964|d07fe2276972c7f2|@Resources/Images/Buttons/1.16/Option Blue.png
 983|285ecf9d614ea342|@Resources/Images/Buttons/1.16/Option Green.png
+952|276aa6c0a6c31d56|@Resources/Images/Buttons/1.16/Option Narrow Blue.png
+957|8059d330a55361a2|@Resources/Images/Buttons/1.16/Option Narrow Green.png
+947|e106c6d5d27f2bd2|@Resources/Images/Buttons/1.16/Option Narrow Orange.png
+944|ea3345cdab05fa52|@Resources/Images/Buttons/1.16/Option Narrow Red.png
 966|e3069fe1eb6cd371|@Resources/Images/Buttons/1.16/Option Orange.png
 962|38b950c5121268d3|@Resources/Images/Buttons/1.16/Option Red.png
 2138|a2aee1494245cfdf|@Resources/Images/Buttons/1.16/Player Counter Blue.png
@@ -2830,6 +2851,10 @@
 1379|1a2a718395abc00c|@Resources/Images/Buttons/1.33/Music Bar Column Red.png
 1123|6f2ba5e00cbab805|@Resources/Images/Buttons/1.33/Option Blue.png
 1104|76fb2c6d1b85b5ef|@Resources/Images/Buttons/1.33/Option Green.png
+1067|9b301ec2e709a63f|@Resources/Images/Buttons/1.33/Option Narrow Blue.png
+1060|febfc6c9374780da|@Resources/Images/Buttons/1.33/Option Narrow Green.png
+1055|1ea1eaed516a6b5b|@Resources/Images/Buttons/1.33/Option Narrow Orange.png
+1044|efccce1e29dc9133|@Resources/Images/Buttons/1.33/Option Narrow Red.png
 1113|17d940d2493413d7|@Resources/Images/Buttons/1.33/Option Orange.png
 1099|070eda4a66f3f0c1|@Resources/Images/Buttons/1.33/Option Red.png
 2512|df5a6c0f564c7aa9|@Resources/Images/Buttons/1.33/Player Counter Blue.png
@@ -3206,6 +3231,10 @@
 1366|e0d1a2488ffe4da6|@Resources/Images/Buttons/1.5/Music Bar Column Red.png
 1008|94abc1cc5eb7d923|@Resources/Images/Buttons/1.5/Option Blue.png
 1028|4c182f2833c07862|@Resources/Images/Buttons/1.5/Option Green.png
+994|156611e07a32c4e0|@Resources/Images/Buttons/1.5/Option Narrow Blue.png
+1015|5958e97ccbc99767|@Resources/Images/Buttons/1.5/Option Narrow Green.png
+978|eec0f268d962f132|@Resources/Images/Buttons/1.5/Option Narrow Orange.png
+992|9493f565cb06b333|@Resources/Images/Buttons/1.5/Option Narrow Red.png
 993|4095cc8dfe78e208|@Resources/Images/Buttons/1.5/Option Orange.png
 1003|c10a1688dccbcc24|@Resources/Images/Buttons/1.5/Option Red.png
 2382|32fa32dac3f05410|@Resources/Images/Buttons/1.5/Player Counter Blue.png
@@ -3582,6 +3611,10 @@
 1626|b2825a792cfbcaa3|@Resources/Images/Buttons/1.73/Music Bar Column Red.png
 1273|31558470bdf5fdbd|@Resources/Images/Buttons/1.73/Option Blue.png
 1260|3b7548e1c6da0a80|@Resources/Images/Buttons/1.73/Option Green.png
+1303|54d72b59341a7b35|@Resources/Images/Buttons/1.73/Option Narrow Blue.png
+1300|6ceca5863e1e9af3|@Resources/Images/Buttons/1.73/Option Narrow Green.png
+1283|e425e7d276dffa01|@Resources/Images/Buttons/1.73/Option Narrow Orange.png
+1286|484eebd48977b7dc|@Resources/Images/Buttons/1.73/Option Narrow Red.png
 1252|8a2e5e919f7c9464|@Resources/Images/Buttons/1.73/Option Orange.png
 1256|9ae1cff8cba1f5e8|@Resources/Images/Buttons/1.73/Option Red.png
 2914|e8f8b852b9060c40|@Resources/Images/Buttons/1.73/Player Counter Blue.png
@@ -3958,6 +3991,10 @@
 1018|4db08fdb5a936bd9|@Resources/Images/Buttons/1/Music Bar Column Red.png
 758|3d426c4dcab67626|@Resources/Images/Buttons/1/Option Blue.png
 755|5d5d8d6ac7596579|@Resources/Images/Buttons/1/Option Green.png
+753|df3ae80efb48ac49|@Resources/Images/Buttons/1/Option Narrow Blue.png
+750|36a00b72eab7201c|@Resources/Images/Buttons/1/Option Narrow Green.png
+747|7e6a91478634dcba|@Resources/Images/Buttons/1/Option Narrow Orange.png
+744|872b84d348db7942|@Resources/Images/Buttons/1/Option Narrow Red.png
 754|2cc3fddcfeda7deb|@Resources/Images/Buttons/1/Option Orange.png
 751|91f96f726d7e92aa|@Resources/Images/Buttons/1/Option Red.png
 1781|7d2916f564b7e1c7|@Resources/Images/Buttons/1/Player Counter Blue.png
@@ -4334,6 +4371,10 @@
 1841|b697046483a02c4f|@Resources/Images/Buttons/2.31/Music Bar Column Red.png
 1459|b53ceab82bafac9f|@Resources/Images/Buttons/2.31/Option Blue.png
 1447|de51bab3039f1ef6|@Resources/Images/Buttons/2.31/Option Green.png
+1383|56e2cdbe39c47a75|@Resources/Images/Buttons/2.31/Option Narrow Blue.png
+1396|7d17ba120d178e03|@Resources/Images/Buttons/2.31/Option Narrow Green.png
+1386|30a8dc8c122ae839|@Resources/Images/Buttons/2.31/Option Narrow Orange.png
+1351|31956673d31b8f33|@Resources/Images/Buttons/2.31/Option Narrow Red.png
 1437|9c46fee4d1a4c6a0|@Resources/Images/Buttons/2.31/Option Orange.png
 1419|b18454b5fe9dd7cd|@Resources/Images/Buttons/2.31/Option Red.png
 3268|f5f99ef0b550bee9|@Resources/Images/Buttons/2.31/Player Counter Blue.png
@@ -4710,6 +4751,10 @@
 1973|5614b6a5633b6670|@Resources/Images/Buttons/2.67/Music Bar Column Red.png
 1843|78ea8334a5e5a34f|@Resources/Images/Buttons/2.67/Option Blue.png
 1852|59338e458636810c|@Resources/Images/Buttons/2.67/Option Green.png
+1724|3439e10baceef1d7|@Resources/Images/Buttons/2.67/Option Narrow Blue.png
+1719|1a3440fd20fd356b|@Resources/Images/Buttons/2.67/Option Narrow Green.png
+1706|aa9031075f0b6134|@Resources/Images/Buttons/2.67/Option Narrow Orange.png
+1713|9354f129effff85c|@Resources/Images/Buttons/2.67/Option Narrow Red.png
 1845|a132182e716a529d|@Resources/Images/Buttons/2.67/Option Orange.png
 1816|19b1d3f4c426025e|@Resources/Images/Buttons/2.67/Option Red.png
 3781|b756c06a302a1eb8|@Resources/Images/Buttons/2.67/Player Counter Blue.png
@@ -5086,6 +5131,10 @@
 1457|df0403797e278d47|@Resources/Images/Buttons/2/Music Bar Column Red.png
 1149|586da6ada128fc6d|@Resources/Images/Buttons/2/Option Blue.png
 1136|e1f90b8cf90b7a8a|@Resources/Images/Buttons/2/Option Green.png
+1126|e4028b0db35573c2|@Resources/Images/Buttons/2/Option Narrow Blue.png
+1118|02e8e4e05b8e3ff4|@Resources/Images/Buttons/2/Option Narrow Green.png
+1106|f2abff25ab4a9a28|@Resources/Images/Buttons/2/Option Narrow Orange.png
+1102|8172bf570bb2084b|@Resources/Images/Buttons/2/Option Narrow Red.png
 1126|8fad2e397ce7d620|@Resources/Images/Buttons/2/Option Orange.png
 1122|a2ae55e5ca08c953|@Resources/Images/Buttons/2/Option Red.png
 2991|05638adf84946272|@Resources/Images/Buttons/2/Player Counter Blue.png
@@ -5462,6 +5511,10 @@
 2390|3736751d024163db|@Resources/Images/Buttons/3.46/Music Bar Column Red.png
 2067|b9bc5c6774b17b70|@Resources/Images/Buttons/3.46/Option Blue.png
 2050|f6f89ede54965b9d|@Resources/Images/Buttons/3.46/Option Green.png
+2048|eb71b51c2dcd40bb|@Resources/Images/Buttons/3.46/Option Narrow Blue.png
+2023|2e4c4ed39814d9ed|@Resources/Images/Buttons/3.46/Option Narrow Green.png
+2035|e40cdb412fc435be|@Resources/Images/Buttons/3.46/Option Narrow Orange.png
+2021|53c08feb6944e266|@Resources/Images/Buttons/3.46/Option Narrow Red.png
 2046|95918da852e856be|@Resources/Images/Buttons/3.46/Option Orange.png
 2010|8eec68595b8b719c|@Resources/Images/Buttons/3.46/Option Red.png
 4270|4e3ac01e29985c12|@Resources/Images/Buttons/3.46/Player Counter Blue.png
@@ -5838,6 +5891,10 @@
 2038|bf1febeccb9eabae|@Resources/Images/Buttons/3/Music Bar Column Red.png
 1463|690217f96cebf0e5|@Resources/Images/Buttons/3/Option Blue.png
 1417|e0ff519e0576ced3|@Resources/Images/Buttons/3/Option Green.png
+1428|c7bfb2f2722fa8ad|@Resources/Images/Buttons/3/Option Narrow Blue.png
+1381|f2ee3d5f4903caad|@Resources/Images/Buttons/3/Option Narrow Green.png
+1419|1f531a92ca4d31f5|@Resources/Images/Buttons/3/Option Narrow Orange.png
+1381|6c90e3c9067e6c6e|@Resources/Images/Buttons/3/Option Narrow Red.png
 1452|34fb78dd03ee72b3|@Resources/Images/Buttons/3/Option Orange.png
 1423|6d3530c09bebad52|@Resources/Images/Buttons/3/Option Red.png
 3523|c693931d952ae967|@Resources/Images/Buttons/3/Player Counter Blue.png
@@ -6214,6 +6271,10 @@
 2424|ad67a392556719b5|@Resources/Images/Buttons/4/Music Bar Column Red.png
 1558|5e57e631c381dea3|@Resources/Images/Buttons/4/Option Blue.png
 1566|ddd530fb008f48fe|@Resources/Images/Buttons/4/Option Green.png
+1524|dffd46a8c9015658|@Resources/Images/Buttons/4/Option Narrow Blue.png
+1528|cfa695c724298333|@Resources/Images/Buttons/4/Option Narrow Green.png
+1515|e8447966bd97c474|@Resources/Images/Buttons/4/Option Narrow Orange.png
+1510|2336cf5c5e5ff727|@Resources/Images/Buttons/4/Option Narrow Red.png
 1547|39072589dd1cf4b6|@Resources/Images/Buttons/4/Option Orange.png
 1542|d354f21fe2aa150e|@Resources/Images/Buttons/4/Option Red.png
 4573|47322d1ba980c610|@Resources/Images/Buttons/4/Player Counter Blue.png
@@ -6377,13 +6438,13 @@
 5317|fb7d09830493f0ba|@Resources/Images/Buttons/4/YouTube Play Orange.png
 5107|c8b381f92ef89e91|@Resources/Images/Buttons/4/YouTube Play Red.png
 522|75cdee0e2711d853|@Resources/LICENSE.txt
-10368|184dd39ec964bf60|@Resources/Languages/English.inc
+10424|cd2560416bd9fe44|@Resources/Languages/English.inc
 134|a9ef1780139dd435|@Resources/Languages/Notes English.txt
 151|210b13ace8d3bbee|@Resources/Languages/Notes Turkish.txt
-10526|0817fd537105f50f|@Resources/Languages/Turkish.inc
+10584|cb879da9bd94e75b|@Resources/Languages/Turkish.inc
 2668|13a6b49a2ba262d7|@Resources/Player/index.html
-14789|eb82e9550b8a3d82|@Resources/README - English.txt
-15269|86afcb01aea97895|@Resources/README - Turkce.txt
+14908|234be6465aaede78|@Resources/README - English.txt
+15347|0b2b58aede5b28cb|@Resources/README - Turkce.txt
 198|62f9d888833e5a11|@Resources/Scales/0.75 L.inc
 208|113cbe2564b98fac|@Resources/Scales/0.75 M.inc
 208|93e66746a5bcba45|@Resources/Scales/0.75 S.inc
@@ -6409,9 +6470,9 @@
 198|c00b4bf64aa2c536|@Resources/Scales/3 S.inc
 184|cd4afdef9c7583ea|@Resources/Scales/3 XL.inc
 198|a0a60d0fc34f1c7b|@Resources/Scales/3 XS.inc
-81116|fcdfab5eff916787|@Resources/Scripts/AI Core.lua
+82986|14e329fb5830f8b3|@Resources/Scripts/AI Core.lua
 47252|71fc4b9e25c05e43|@Resources/Scripts/Drives.lua
-81110|75c08cd25246a076|@Resources/Scripts/English/AI Core.lua
+82980|9acdfb66f0267548|@Resources/Scripts/English/AI Core.lua
 47260|f5cba6c229b4cfba|@Resources/Scripts/English/Drives.lua
 54152|541b43d50b30f900|@Resources/Scripts/English/Hardware Monitor.lua
 46356|a3a9947be4dd0380|@Resources/Scripts/English/ID Card.lua
@@ -6421,7 +6482,7 @@
 46132|cb005af0f9cd6634|@Resources/Scripts/English/Notes.lua
 42524|8cd6e7627d008e05|@Resources/Scripts/English/Power.lua
 39916|243b9e75bfa7f9c8|@Resources/Scripts/English/Recycle Bin.lua
-59150|004e8e3c84c376ec|@Resources/Scripts/English/Settings.lua
+60290|4e245fce872f88cc|@Resources/Scripts/English/Settings.lua
 45828|113e0ff452e5d563|@Resources/Scripts/English/TDRainmeter Kurulum.lua
 44104|562effe1ce4e5e60|@Resources/Scripts/English/Volume.lua
 81100|eda6979487de611f|@Resources/Scripts/English/YouTube Player.lua
@@ -6439,14 +6500,14 @@
 42522|a12c22c8f14601f3|@Resources/Scripts/Power.lua
 43664|039065b26f880ccf|@Resources/Scripts/QBot.cs
 39918|b1f50da77e97e66f|@Resources/Scripts/Recycle Bin.lua
-59180|01b718c960707476|@Resources/Scripts/Settings.lua
+60320|44785fa047cb54be|@Resources/Scripts/Settings.lua
 3342|457d7dc370c98729|@Resources/Scripts/SystemBridge.ps1
 22255|9a830ad4014de2b6|@Resources/Scripts/SystemCommands.cs
-85137|ef7d24b5443e7321|@Resources/Scripts/SystemHost.cs
+85466|9aa89b86442be6dc|@Resources/Scripts/SystemHost.cs
 44703|bfb7051e0173d553|@Resources/Scripts/SystemQuick.cs
 59682|71f6a743b58db8ae|@Resources/Scripts/SystemTools.cs
 15742|3208499a64ebf8b5|@Resources/Scripts/SystemVisual.cs
-373760|488cdad77172c60c|@Resources/Scripts/TDRHost.dll
+373760|8f42bae9b8ff6d94|@Resources/Scripts/TDRHost.dll
 45842|3e6b7da51f784221|@Resources/Scripts/TDRainmeter Kurulum.lua
 44112|146f71603543b0d2|@Resources/Scripts/Volume.lua
 81006|f89e069ff4bba472|@Resources/Scripts/YouTube Player.lua
@@ -6455,7 +6516,7 @@
 133|596d3d6d2e63d743|@Resources/Scripts/qBot Connect.cmd
 86036|efb9d256a915f830|@Resources/Scripts/qBot.lua
 1061|89481e6b2915bb96|@Resources/Scripts/qBotBridge.ps1
-1076|d2e548cd8d464f16|@Resources/Settings/AI Core.inc
+1440|7d18f2b8e84b539a|@Resources/Settings/AI Core.inc
 4908|c5bd8297b5d135e5|@Resources/Settings/Behavior.inc
 2238|4c18c8aaa9aa05ae|@Resources/Settings/Hotkeys.inc
 374|c9caab11c437a63b|@Resources/Settings/Language.inc
@@ -6479,7 +6540,7 @@
 31926|c7bf5f72b9882cf9|@Resources/qBot/Server.inc
 50230|2ecbca115e22c93e|@Resources/qBot/Speed.inc
 46620|3daf8e95d3ed2729|@Resources/qBot/Torrents.inc
-19970|d1000cd7666baa3a|AI/AI Core/AI Core.ini
+20198|f2dec7fa75d9e380|AI/AI Core/AI Core.ini
 5288|6f060c0772193281|Audio/Lyrics/Lyrics.ini
 23878|3f1b7842300fec36|Audio/Music Bar/Music Bar.ini
 9388|b2a1a0f622b0d7c9|Audio/Volume/Volume.ini
@@ -6488,7 +6549,7 @@
 151|210b13ace8d3bbee|Desktop/Notes/Notes.txt
 34380|42518898b5def3b1|Launchers/Multimedia/Multimedia.ini
 46812|e460a6aa4f83c698|Media/YouTube Player/YouTube Player.ini
-126358|b3da619bdebae761|Settings/Settings.ini
+128418|0c55b0497201d834|Settings/Settings.ini
 18956|67612825ab10e6cb|Setup/TDRainmeter Kurulum.ini
 61142|872bb36f5f1304d8|System/Drives/Drives.ini
 44258|f21a438ae12f5dfa|System/Hardware Monitor/Hardware Monitor.ini
@@ -6498,4 +6559,4 @@
 4690|29a9156774420c28|qBot/Server/Server.ini
 4764|3ec6bf89c50b9881|qBot/Speed/Speed.ini
 5192|c28184e0a8a5b424|qBot/Torrents/Torrents.ini
-819999|9d448a94d64eeb75|@Resources/Repair.zip
+821873|bfedc513ae51a982|@Resources/Repair.zip

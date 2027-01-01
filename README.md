@@ -66,7 +66,7 @@
 
 ### 🌐 Center
 
-The AI core in the exact center of the screen reacts to music, and its color turns to a warning when the PC gets hot. It has **ten views**: Rings, Lines, Rhythm, Particles, Clock, Globe, Radar, Wolf, Cover, Matrix. On **Auto** it changes by itself with the tempo of the music. Clicks pass through it, so it never blocks your desktop icons.
+The AI core in the exact center of the screen reacts to music, and its color turns to a warning when the PC gets hot. Its **ring** (Rings, Lines, Rhythm, Particles) and its **center** (Cloud, Clock, Globe, Radar, Wolf, Cover, Matrix) are chosen separately, for example Lines with Wolf. That makes **28 combinations**. A part set to **Auto** changes by itself with the tempo of the music. Clicks pass through it, so it never blocks your desktop icons.
 
 ### 🗂️ Shortcuts and notes
 
